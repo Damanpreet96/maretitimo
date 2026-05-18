@@ -394,10 +394,29 @@ h6.bg-color-head.test.text-center {
     font-size: 16px !important;
     display: inline-block;
 }
+.slick-slide {
+    margin: 0px 8px;
+    border: 1px solid #cbcbcb;
+    border-radius: 3px;
+    padding: 0px 15px;
+    min-height: fit-content !important;
+    height: 360px !important;
+}
 section.prod-slider .slick-slide img {
     display: block;
     width: 100%;
-    padding: 0 10px;     
+    padding: 0;    
+    
+}
+.product-info h4 {
+  font-size: 16px;
+  margin-bottom: 5px;
+  transition: 0.3s;
+}
+
+.product-info p {
+  font-size: 14px;
+  color: #777;
 }
 section.prod-slider h2.custon-heading.text-center {
     margin-bottom: 60px;
@@ -1117,19 +1136,17 @@ header.header {
 }
 
 .feature-list li {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-
-  background: #fff;
-  padding: 18px 20px;
-  border-radius: 12px;
-
-  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
-
-  font-size: 17px;
-  font-weight: 600;
-  color: #111;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #fff;
+    padding: 18px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    font-size: 17px;
+    font-weight: 600;
+    color: #19065f;
+    border-top: 3px solid #f49d4b;
 }
 
 .feature-list img {
@@ -1658,4 +1675,14 @@ header.header {
     background: #fef9f4;    
 }
 }
+.feature-box h4 {
+  background: linear-gradient(to right, #ff7a00 50%, transparent 50%);
+  background-size: 200% 100%;
+  background-position: right;
+  transition: 0.3s;
+}
 
+.feature-box:hover h4 {
+  background-position: left;
+  color: #fff;
+}
